@@ -1,0 +1,14 @@
+<svg width="420" height="140" viewBox="0 0 420 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="12" y="12" width="108" height="84" rx="14" stroke="#C10073" stroke-width="8"/>
+  <path d="M12 72H120" stroke="#C10073" stroke-width="8"/>
+  <circle cx="42" cy="45" r="12" stroke="#C10073" stroke-width="6"/>
+  <circle cx="90" cy="45" r="12" stroke="#C10073" stroke-width="6"/>
+  <path d="M30 33L54 57" stroke="#C10073" stroke-width="5" stroke-linecap="round"/>
+  <path d="M54 33L30 57" stroke="#C10073" stroke-width="5" stroke-linecap="round"/>
+  <path d="M78 33L102 57" stroke="#C10073" stroke-width="5" stroke-linecap="round"/>
+  <path d="M102 33L78 57" stroke="#C10073" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="40" cy="83" r="5.5" fill="#C10073"/>
+  <circle cx="92" cy="83" r="5.5" fill="#C10073"/>
+  <text x="148" y="63" fill="#0F172A" font-size="38" font-weight="800" font-family="Inter, Arial, sans-serif">AspazJ</text>
+  <text x="148" y="92" fill="#64748B" font-size="16" font-weight="500" font-family="Inter, Arial, sans-serif">Kitchen equipment catalog</text>
+</svg>
